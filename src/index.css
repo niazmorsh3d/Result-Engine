@@ -1,0 +1,190 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: 'Nikosh';
+  src: url('./assets/fonts/Nikosh.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    /* Crisp paper-inspired light palette for comfortable daytime use */
+    --bg-canvas: #f2f5f9;
+    --bg-surface: #ffffff;
+    --bg-elevated: #e8eef6;
+    --bg-inset: #f8fafc;
+    --bg-subhead: #edf2f7;
+    --bg-combined: #e2f3f7;
+    --bg-combined-sub: #edf8fa;
+    --border-subtle: #d3dce8;
+    --border-strong: #bac7d8;
+    --border-grid: #e2e8f0;
+    --text-strong: #111827;
+    --text-primary: #1e293b;
+    --text-secondary: #334155;
+    --text-muted: #5b687c;
+    --text-placeholder: #8a97aa;
+    --accent-bg: #0e7490;
+    --accent-hover: #0c627a;
+    --accent-fg: #ffffff;
+    --accent-text: #0e7490;
+    --accent-soft-text: #155e75;
+    --accent-soft-bg: rgba(14, 116, 144, 0.1);
+    --accent-soft-border: rgba(14, 116, 144, 0.34);
+  }
+
+  :root.dark {
+    color-scheme: dark;
+    /* Restful warm charcoal-slate palette designed for zero eye strain */
+    --bg-canvas: #14171d;
+    --bg-surface: #1c2028;
+    --bg-elevated: #232833;
+    --bg-inset: #181c24;
+    --bg-subhead: #1f242e;
+    --bg-combined: #1e2e35;
+    --bg-combined-sub: #1b2930;
+    --border-subtle: #2e3545;
+    --border-strong: #384256;
+    --border-grid: #262c3a;
+    --text-strong: #e6ecf5;
+    --text-primary: #d8dee9;
+    --text-secondary: #b8c2d1;
+    --text-muted: #94a0b3;
+    --text-placeholder: #667387;
+    --accent-bg: #3fa3b8;
+    --accent-hover: #4db5ca;
+    --accent-fg: #0b1317;
+    --accent-text: #66c7da;
+    --accent-soft-text: #8fd7e6;
+    --accent-soft-bg: rgba(63, 163, 184, 0.13);
+    --accent-soft-border: rgba(63, 163, 184, 0.4);
+  }
+
+  html {
+    font-family: 'Nikosh', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    letter-spacing: 0.005em;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  /* Tabular numerals rendered in Nikosh across tables and reports */
+  .font-mono-num {
+    font-family: 'Nikosh', 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Subtle scrollbar synced with current theme */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-canvas);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-subtle);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-bg);
+  }
+}
+
+/* Counter-rotating blue-cyan glowing orbital rings (compositor transform only) */
+@keyframes orbitRotateCw {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbitRotateCcw {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-orbit-cw {
+  animation: orbitRotateCw 24s linear infinite;
+}
+
+.animate-orbit-ccw {
+  animation: orbitRotateCcw 16s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit-cw,
+  .animate-orbit-ccw {
+    animation: none;
+  }
+}
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+/* A4 Print Stylesheets */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 8mm;
+  }
+
+  :root,
+  :root.dark {
+    --bg-canvas: #ffffff !important;
+    --bg-surface: #ffffff !important;
+    --text-primary: #0f172a !important;
+    --text-strong: #0f172a !important;
+  }
+
+  html,
+  body,
+  #root {
+    font-family: 'Nikosh', sans-serif !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page-break {
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .print-page-break:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}

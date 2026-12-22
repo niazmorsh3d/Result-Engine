@@ -1,0 +1,8 @@
+{
+  "name": "স্কুল রেজাল্ট ও প্রগতিপত্র ইঞ্জিন",
+  "description": "৬ষ্ঠ থেকে ১০ম শ্রেণির সম্পূর্ণ অফলাইন স্কুল রেজাল্ট, ট্যাবুলেশন শিট ও A4 প্রগতিপত্র তৈরির অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

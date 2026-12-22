@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="bn" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Result Engine — স্কুল রেজাল্ট ও প্রগতিপত্র</title>
+    <meta name="description" content="৬ষ্ঠ থেকে ১০ম শ্রেণির সম্পূর্ণ অফলাইন স্কুল রেজাল্ট, ট্যাবুলেশন শিট ও A4 প্রগতিপত্র তৈরির ওপেনসোর্স অ্যাপ।" />
+    <meta property="og:title" content="Result Engine — স্কুল রেজাল্ট ও প্রগতিপত্র" />
+    <meta property="og:description" content="৬ষ্ঠ থেকে ১০ম শ্রেণির সম্পূর্ণ অফলাইন স্কুল রেজাল্ট, ট্যাবুলেশন শিট ও A4 প্রগতিপত্র তৈরির ওপেনসোর্স অ্যাপ।" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#14171D" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Result Engine" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="128x128" href="/icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('result_engine_theme') === 'light') {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[var(--bg-canvas)] text-[var(--text-primary)] antialiased selection:bg-[var(--accent-soft-bg)] selection:text-[var(--text-strong)]">
+    <div id="root">
+      <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:'Nikosh',sans-serif;font-size:15px;">
+        Result Engine চালু হচ্ছে...
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

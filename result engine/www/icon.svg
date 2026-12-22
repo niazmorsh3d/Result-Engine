@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="navyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B162C" />
+      <stop offset="100%" stop-color="#050B16" />
+    </linearGradient>
+    <linearGradient id="cyanAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#navyBg)" />
+  <rect x="24" y="24" width="464" height="464" rx="88" fill="none" stroke="#1E3A5F" stroke-width="4" />
+  <path d="M128 148c0-15.464 12.536-28 28-28h200c15.464 0 28 12.536 28 28v216c0 15.464-12.536 28-28 28H156c-15.464 0-28-12.536-28-28V148z" fill="#0F203D" stroke="url(#cyanAccent)" stroke-width="10" />
+  <path d="M176 196h160M176 248h160M176 300h96" stroke="#94A3B8" stroke-width="14" stroke-linecap="round" />
+  <circle cx="332" cy="316" r="44" fill="#060D19" stroke="url(#cyanAccent)" stroke-width="10" />
+  <path d="M314 316l13 13 25-27" fill="none" stroke="#22D3EE" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
