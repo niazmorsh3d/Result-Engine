@@ -62,6 +62,27 @@ X-GNOME-UsesNotifications=true
 EOF
 chmod 0644 "$STAGE_DIR/usr/share/applications/result-engine.desktop"
 
+mkdir -p "$STAGE_DIR/usr/share/doc/result-engine"
+cat > "$STAGE_DIR/usr/share/doc/result-engine/copyright" << 'EOF'
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Result Engine
+Upstream-Contact: Niaz Morshed <niaz.morshed@resultengine.local>
+
+Files: *
+Copyright: 2026 Niaz Morshed
+License: GPL-3+
+
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ On Debian systems, the full text of the GNU General Public License
+ version 3 can be found in `/usr/share/common-licenses/GPL-3`.
+EOF
+chmod 0644 "$STAGE_DIR/usr/share/doc/result-engine/copyright"
+
 INSTALLED_SIZE=$(du -sk "$STAGE_DIR" | awk '{print $1}')
 
 cat > "$STAGE_DIR/DEBIAN/control" << EOF

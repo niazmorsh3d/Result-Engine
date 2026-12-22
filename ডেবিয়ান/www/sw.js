@@ -87,7 +87,7 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "revision": "8f3249ca9d56a5045ad8e626b59adac1"
   }, {
     "url": "index.html",
-    "revision": "b209d2dc223b4610afba57c5013deaa0"
+    "revision": "73e90eef777110b18d50e01b2416b024"
   }, {
     "url": "icon.svg",
     "revision": "e779ce3a5e3768f7569ef231d5d83bec"
@@ -161,10 +161,10 @@ define(['./workbox-7e5eb42b'], (function (workbox) { 'use strict';
     "url": "assets/jetbrains-mono-cyrillic-400-normal-BEIGL1Tu.woff2",
     "revision": null
   }, {
-    "url": "assets/index-Cm-dLdtg.css",
+    "url": "assets/index-CVqQ17IU.js",
     "revision": null
   }, {
-    "url": "assets/index-C1J1Bcg5.js",
+    "url": "assets/index-BGG85quz.css",
     "revision": null
   }, {
     "url": "assets/dist-D8n8LVzW.js",
